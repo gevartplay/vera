@@ -5109,5 +5109,10 @@
       }
     ],
     "breaks": []
+  },
+  "2026-12-21": {
+    "dayOff": true,
+    "bookings": [],
+    "breaks": []
   }
 }
