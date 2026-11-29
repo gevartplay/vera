@@ -5119,5 +5119,24 @@
     "dayOff": true,
     "bookings": [],
     "breaks": []
+  },
+  "2027-01-29": {
+    "dayOff": false,
+    "bookings": [],
+    "breaks": []
+  },
+  "2027-01-28": {
+    "dayOff": false,
+    "bookings": [
+      {
+        "start": "17:00",
+        "end": "20:00",
+        "name": "Аня ногти",
+        "phone": "",
+        "service": "Перманент губ",
+        "note": ""
+      }
+    ],
+    "breaks": []
   }
 }
