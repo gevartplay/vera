@@ -5576,5 +5576,19 @@
     "dayOff": true,
     "bookings": [],
     "breaks": []
+  },
+  "2027-01-27": {
+    "dayOff": false,
+    "bookings": [
+      {
+        "start": "14:30",
+        "end": "16:00",
+        "name": "Надежда Макс",
+        "phone": "",
+        "service": "Коррекция",
+        "note": "Брови и может глаза"
+      }
+    ],
+    "breaks": []
   }
 }
