@@ -4820,14 +4820,6 @@
     "dayOff": false,
     "bookings": [
       {
-        "start": "15:00",
-        "end": "20:00",
-        "name": "Ногти",
-        "phone": "",
-        "service": "Другое",
-        "note": ""
-      },
-      {
         "start": "13:00",
         "end": "14:00",
         "name": "4830",
